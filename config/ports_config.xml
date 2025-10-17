@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ports>
+  <!-- Robot 1 – Real -->
+  <real>
+    <egm_port>6515</egm_port>
+    <force_port>10001</force_port>
+    <joint_velocity_port>11001</joint_velocity_port>
+  </real>
+
+  <!-- Robot 1 – Sim -->
+  <sim>
+    <egm_port>6525</egm_port>
+    <force_port>10011</force_port>
+    <joint_velocity_port>11011</joint_velocity_port>
+  </sim>
+
+  <!-- Robot 2 – Real -->
+  <real2>
+    <egm_port>6520</egm_port>
+    <force_port>13001</force_port>
+    <joint_velocity_port>12001</joint_velocity_port>
+  </real2>
+
+  <!-- Robot 2 – Sim -->
+  <sim2>
+    <egm_port>6530</egm_port>
+    <force_port>13011</force_port>
+    <joint_velocity_port>12011</joint_velocity_port>
+  </sim2>
+</ports>
+
